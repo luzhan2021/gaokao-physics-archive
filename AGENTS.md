@@ -1,11 +1,5 @@
 # AGENTS.md
 
-> **经验/规范入口（Phase 0，2026-12-24，主仓库共享库）**
-> - 通用共享库：`cloud-intelligence-learning/docs/experience/README.md`
-> - 物理学科经验：`cloud-intelligence-learning/docs/experience/subjects/physics.md`
-> - 本仓专用规范/经验：`高考物理真题制作规范.md`、`材料处理与OCR规范.md`、`图片尺寸处理规范.md`、`交叉校对/规范.md`、`docs/AGENTS.md`、`进度记录.md`
-> 本仓文档只记录本仓特有约定与案例；通用规则请改主仓库共享库，**不要在本仓或其它学科/仓库复制**。
-
 给在本仓库工作的 AI / 协作者：**动手前先读本文件**，再读
 `高考物理真题制作规范.md`（核心）、`LaTeX_format_ReadMe.md`（排版）、
 `材料处理与OCR规范.md`（材料/OCR）、`图片尺寸处理规范.md`（图片尺寸重排）、
